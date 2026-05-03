@@ -1,0 +1,42 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-bnpp-green-primary: #00965A;
+  --color-bnpp-green-dark: #007348;
+  --color-bnpp-green-medium: #009C6D;
+  --color-bnpp-green-light: #8DC9AB;
+  --color-bnpp-text-primary: #141414;
+  --color-bnpp-text-secondary: #2D2926;
+  --color-bnpp-bg-white: #FFFFFF;
+  --color-bnpp-bg-gray: #F5F5F5;
+  --color-bnpp-footer: #2D2926;
+  --color-bnpp-border: #E0E0E0;
+
+  --shadow-card: 0 2px 8px rgba(0,0,0,0.08);
+  --shadow-hover: 0 4px 16px rgba(0,0,0,0.12);
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+}
+
+@layer base {
+  body {
+    @apply font-sans text-bnpp-text-primary bg-bnpp-bg-white antialiased;
+  }
+}
+
+.bnpp-container {
+  @apply max-w-[1200px] mx-auto px-4 md:px-8;
+}
+
+.btn-primary {
+  @apply bg-bnpp-green-primary text-white font-semibold py-3 px-6 rounded-md transition-all duration-200 hover:bg-bnpp-green-dark active:scale-[0.98] disabled:bg-gray-400;
+}
+
+.btn-secondary {
+  @apply border-2 border-bnpp-green-primary text-bnpp-green-primary font-semibold py-3 px-6 rounded-md transition-all duration-200 hover:bg-[#E8F5EF] active:scale-[0.98];
+}
